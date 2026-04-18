@@ -1,0 +1,133 @@
+2026-04-18 19:37:02,906 [INFO] ============================================================
+2026-04-18 19:37:02,906 [INFO] export_to_sheets — started
+2026-04-18 19:37:02,906 [INFO] Source        → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-18 19:37:02,906 [INFO] Spreadsheet   → visualize-pipeline
+2026-04-18 19:37:02,906 [INFO] Log           → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/export_to_sheets.log
+2026-04-18 19:37:02,907 [INFO] ============================================================
+2026-04-18 19:37:02,933 [INFO] Loaded 6 parquet files
+2026-04-18 19:37:03,048 [INFO] KPIs computed:
+2026-04-18 19:37:03,049 [INFO]   total_sales                      904,975.10
+2026-04-18 19:37:03,049 [INFO]   total_returns                     27,259.78
+2026-04-18 19:37:03,049 [INFO]   net_sales                        877,715.32
+2026-04-18 19:37:03,049 [INFO]   avg_sales_per_store              180,995.02
+2026-04-18 19:37:03,049 [INFO]   avg_sales_per_product             90,497.51
+2026-04-18 19:37:03,049 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-18 19:37:03,095 [INFO] sales_detail   — 7,173 rows
+2026-04-18 19:37:03,095 [INFO] returns_detail — 215 rows
+2026-04-18 19:37:03,095 [INFO] Authenticating with Google Sheets...
+2026-04-18 19:37:05,878 [INFO] Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=941306202044-u9d6u7aav0vqtm1thjcnn4017qsvk5ej.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A53235%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fspreadsheets+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=xHAbhWitPUW7zcjtVaZ24fHFSSxFMx&code_challenge=kpownGM6WZIg5lxSSleQFr2xAjr8ZGPFrlZ3ETW4KXQ&code_challenge_method=S256&access_type=offline
+2026-04-18 19:40:59,896 [INFO] ============================================================
+2026-04-18 19:40:59,897 [INFO] export_to_sheets — started
+2026-04-18 19:40:59,897 [INFO] Source        → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-18 19:40:59,897 [INFO] Spreadsheet   → visualize-pipeline
+2026-04-18 19:40:59,897 [INFO] Log           → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/export_to_sheets.log
+2026-04-18 19:40:59,897 [INFO] ============================================================
+2026-04-18 19:40:59,927 [INFO] Loaded 6 parquet files
+2026-04-18 19:40:59,929 [INFO] KPIs computed:
+2026-04-18 19:40:59,930 [INFO]   total_sales                      904,975.10
+2026-04-18 19:40:59,930 [INFO]   total_returns                     27,259.78
+2026-04-18 19:40:59,930 [INFO]   net_sales                        877,715.32
+2026-04-18 19:40:59,930 [INFO]   avg_sales_per_store              180,995.02
+2026-04-18 19:40:59,930 [INFO]   avg_sales_per_product             90,497.51
+2026-04-18 19:40:59,930 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-18 19:40:59,992 [INFO] sales_detail   — 7,173 rows
+2026-04-18 19:40:59,992 [INFO] returns_detail — 215 rows
+2026-04-18 19:40:59,993 [INFO] Authenticating with Google Sheets...
+2026-04-18 19:41:02,080 [INFO] Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=941306202044-u9d6u7aav0vqtm1thjcnn4017qsvk5ej.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A37581%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fspreadsheets+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=vHAmWuhd7xCdIo5UdOYcNBIMndUALT&code_challenge=GFs3miN1BPiSp8pZnH2ALyius_q4LPBSx4TnqboCX44&code_challenge_method=S256&access_type=offline
+2026-04-18 19:41:15,399 [INFO] "GET /?state=vHAmWuhd7xCdIo5UdOYcNBIMndUALT&iss=https://accounts.google.com&code=4/0Aci98E8cT_JpjZmYu9AqwWqCP3Nto_d7GuHg8nw24mOTlJb2fWhmQija_QvEXI-4HH0__g&scope=https://www.googleapis.com/auth/drive%20https://www.googleapis.com/auth/spreadsheets HTTP/1.1" 200 65
+2026-04-18 19:41:44,531 [INFO] ============================================================
+2026-04-18 19:41:44,531 [INFO] export_to_sheets — started
+2026-04-18 19:41:44,531 [INFO] Source        → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-18 19:41:44,531 [INFO] Spreadsheet   → visualize-pipeline
+2026-04-18 19:41:44,531 [INFO] Log           → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/export_to_sheets.log
+2026-04-18 19:41:44,531 [INFO] ============================================================
+2026-04-18 19:41:44,558 [INFO] Loaded 6 parquet files
+2026-04-18 19:41:44,559 [INFO] KPIs computed:
+2026-04-18 19:41:44,559 [INFO]   total_sales                      904,975.10
+2026-04-18 19:41:44,560 [INFO]   total_returns                     27,259.78
+2026-04-18 19:41:44,560 [INFO]   net_sales                        877,715.32
+2026-04-18 19:41:44,560 [INFO]   avg_sales_per_store              180,995.02
+2026-04-18 19:41:44,560 [INFO]   avg_sales_per_product             90,497.51
+2026-04-18 19:41:44,560 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-18 19:41:44,583 [INFO] sales_detail   — 7,173 rows
+2026-04-18 19:41:44,583 [INFO] returns_detail — 215 rows
+2026-04-18 19:41:44,583 [INFO] Authenticating with Google Sheets...
+2026-04-18 19:42:50,615 [INFO] ============================================================
+2026-04-18 19:42:50,615 [INFO] export_to_sheets — started
+2026-04-18 19:42:50,615 [INFO] Source        → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-18 19:42:50,615 [INFO] Spreadsheet   → visualize-pipeline
+2026-04-18 19:42:50,615 [INFO] Log           → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/export_to_sheets.log
+2026-04-18 19:42:50,616 [INFO] ============================================================
+2026-04-18 19:42:50,643 [INFO] Loaded 6 parquet files
+2026-04-18 19:42:50,644 [INFO] KPIs computed:
+2026-04-18 19:42:50,645 [INFO]   total_sales                      904,975.10
+2026-04-18 19:42:50,645 [INFO]   total_returns                     27,259.78
+2026-04-18 19:42:50,645 [INFO]   net_sales                        877,715.32
+2026-04-18 19:42:50,645 [INFO]   avg_sales_per_store              180,995.02
+2026-04-18 19:42:50,645 [INFO]   avg_sales_per_product             90,497.51
+2026-04-18 19:42:50,645 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-18 19:42:50,671 [INFO] sales_detail   — 7,173 rows
+2026-04-18 19:42:50,671 [INFO] returns_detail — 215 rows
+2026-04-18 19:42:50,671 [INFO] Authenticating with Google Sheets...
+2026-04-18 19:42:51,167 [INFO] Spreadsheet 'visualize-pipeline' not found — creating new
+2026-04-18 19:42:53,450 [INFO] Spreadsheet URL: https://docs.google.com/spreadsheets/d/1s7A0_4plRP53BUoMiCJRgyFsDzgYr9B7GdNNDEU0fEY
+2026-04-18 19:42:55,355 [INFO]   Tab 'kpis' written — 6 rows x 2 cols
+2026-04-18 19:43:20,989 [INFO] ============================================================
+2026-04-18 19:43:20,989 [INFO] export_to_sheets — started
+2026-04-18 19:43:20,989 [INFO] Source        → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-18 19:43:20,989 [INFO] Spreadsheet   → visualize-pipeline
+2026-04-18 19:43:20,989 [INFO] Log           → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/export_to_sheets.log
+2026-04-18 19:43:20,990 [INFO] ============================================================
+2026-04-18 19:43:21,019 [INFO] Loaded 6 parquet files
+2026-04-18 19:43:21,021 [INFO] KPIs computed:
+2026-04-18 19:43:21,021 [INFO]   total_sales                      904,975.10
+2026-04-18 19:43:21,021 [INFO]   total_returns                     27,259.78
+2026-04-18 19:43:21,021 [INFO]   net_sales                        877,715.32
+2026-04-18 19:43:21,021 [INFO]   avg_sales_per_store              180,995.02
+2026-04-18 19:43:21,021 [INFO]   avg_sales_per_product             90,497.51
+2026-04-18 19:43:21,021 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-18 19:43:21,045 [INFO] sales_detail   — 7,173 rows
+2026-04-18 19:43:21,045 [INFO] returns_detail — 215 rows
+2026-04-18 19:43:21,045 [INFO] Authenticating with Google Sheets...
+2026-04-18 19:43:22,221 [INFO] Spreadsheet URL: https://docs.google.com/spreadsheets/d/1s7A0_4plRP53BUoMiCJRgyFsDzgYr9B7GdNNDEU0fEY
+2026-04-18 19:43:23,454 [INFO]   Tab 'kpis' written — 6 rows x 2 cols
+2026-04-18 19:43:28,854 [INFO]   Tab 'sales_detail' written — 7,173 rows x 25 cols
+2026-04-18 19:43:30,611 [INFO]   Tab 'returns_detail' written — 215 rows x 18 cols
+2026-04-18 19:43:30,611 [INFO] ============================================================
+2026-04-18 19:43:30,611 [INFO] SUMMARY — 3 tabs written to Google Sheets
+2026-04-18 19:43:30,611 [INFO]   [OK] kpis           — 6 rows
+2026-04-18 19:43:30,611 [INFO]   [OK] sales_detail   — 7,173 rows
+2026-04-18 19:43:30,611 [INFO]   [OK] returns_detail — 215 rows
+2026-04-18 19:43:30,611 [INFO] Open → https://docs.google.com/spreadsheets/d/1s7A0_4plRP53BUoMiCJRgyFsDzgYr9B7GdNNDEU0fEY
+2026-04-18 19:43:30,611 [INFO] ============================================================
+2026-04-18 20:01:54,254 [INFO] "HEAD /.aws/ HTTP/1.1" 200 65
+2026-04-18 20:06:54,874 [INFO] ============================================================
+2026-04-18 20:06:54,874 [INFO] export_to_sheets — started
+2026-04-18 20:06:54,875 [INFO] Source        → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-18 20:06:54,875 [INFO] Spreadsheet   → visualize-pipeline
+2026-04-18 20:06:54,875 [INFO] Log           → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/export_to_sheets.log
+2026-04-18 20:06:54,875 [INFO] ============================================================
+2026-04-18 20:06:54,987 [INFO] Loaded 6 parquet files
+2026-04-18 20:06:54,989 [INFO] KPIs computed:
+2026-04-18 20:06:54,989 [INFO]   total_sales                      904,975.10
+2026-04-18 20:06:54,989 [INFO]   total_returns                     27,259.78
+2026-04-18 20:06:54,990 [INFO]   net_sales                        877,715.32
+2026-04-18 20:06:54,990 [INFO]   avg_sales_per_store              180,995.02
+2026-04-18 20:06:54,990 [INFO]   avg_sales_per_product             90,497.51
+2026-04-18 20:06:54,990 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-18 20:06:55,013 [INFO] sales_detail   — 7,173 rows
+2026-04-18 20:06:55,014 [INFO] returns_detail — 215 rows
+2026-04-18 20:06:55,014 [INFO] Authenticating with Google Sheets...
+2026-04-18 20:06:56,169 [INFO] Spreadsheet URL: https://docs.google.com/spreadsheets/d/1s7A0_4plRP53BUoMiCJRgyFsDzgYr9B7GdNNDEU0fEY
+2026-04-18 20:06:57,264 [INFO]   Tab 'kpis' written — 6 rows x 2 cols
+2026-04-18 20:06:59,156 [INFO]   Tab 'kpis_wide' written — 1 rows x 6 cols
+2026-04-18 20:07:04,582 [INFO]   Tab 'sales_detail' written — 7,173 rows x 25 cols
+2026-04-18 20:07:05,687 [INFO]   Tab 'returns_detail' written — 215 rows x 18 cols
+2026-04-18 20:07:05,687 [INFO] ============================================================
+2026-04-18 20:07:05,688 [INFO] SUMMARY — 4 tabs written to Google Sheets
+2026-04-18 20:07:05,688 [INFO]   [OK] kpis           — 6 rows
+2026-04-18 20:07:05,688 [INFO]   [OK] kpis_wide      — 1 row x 6 cols
+2026-04-18 20:07:05,688 [INFO]   [OK] sales_detail   — 7,173 rows
+2026-04-18 20:07:05,688 [INFO]   [OK] returns_detail — 215 rows
+2026-04-18 20:07:05,688 [INFO] Open → https://docs.google.com/spreadsheets/d/1s7A0_4plRP53BUoMiCJRgyFsDzgYr9B7GdNNDEU0fEY
+2026-04-18 20:07:05,688 [INFO] ============================================================

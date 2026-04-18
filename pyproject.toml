@@ -1,0 +1,17 @@
+[project]
+name = "claude-ai-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.2.15",
+    "langchain-anthropic>=1.4.0",
+    "langchain-google-genai>=4.2.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "claudecode",
+]

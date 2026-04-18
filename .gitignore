@@ -1,0 +1,26 @@
+# Credentials & secrets
+.env
+.env.*
+*.json.json
+.claude/skills/visualize/credentials/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# Virtual environments
+claudecode/bin/
+claudecode/lib/
+claudecode/lib64
+claudecode/include/
+claudecode/share/
+claudecode/pyvenv.cfg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# gspread token
+.config/gspread/

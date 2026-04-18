@@ -1,0 +1,33 @@
+2026-04-15 09:28:20,128 [INFO] ============================================================
+2026-04-15 09:28:20,128 [INFO] fetchAPI run started at 2026-04-15_09-28-20
+2026-04-15 09:28:20,128 [INFO] Data directory : /workspaces/claude-ai-test/.claude/skills/fetchAPI/data/2026-04-15_09-28-20
+2026-04-15 09:28:20,128 [INFO] Log directory  : /workspaces/claude-ai-test/.claude/skills/fetchAPI/logs/2026-04-15_09-28-20
+2026-04-15 09:28:20,128 [INFO] Total URLs     : 6
+2026-04-15 09:28:20,128 [INFO] ============================================================
+2026-04-15 09:28:20,368 [INFO] Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_customer.csv
+2026-04-15 09:28:20,375 [INFO] Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_date.csv
+2026-04-15 09:28:20,376 [INFO] Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_store.csv
+2026-04-15 09:28:20,376 [INFO] Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_product.csv
+2026-04-15 09:28:20,376 [INFO] Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_sales.csv
+2026-04-15 09:28:20,376 [INFO] Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_returns.csv
+2026-04-15 09:28:20,694 [INFO] HTTP Request: GET https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_customer.csv "HTTP/1.1 200 OK"
+2026-04-15 09:28:20,695 [INFO] SUCCESS — saved dim_customer.csv (3695 bytes) → /workspaces/claude-ai-test/.claude/skills/fetchAPI/data/2026-04-15_09-28-20/dim_customer.csv
+2026-04-15 09:28:20,699 [INFO] HTTP Request: GET https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_returns.csv "HTTP/1.1 200 OK"
+2026-04-15 09:28:20,700 [INFO] SUCCESS — saved fact_returns.csv (6612 bytes) → /workspaces/claude-ai-test/.claude/skills/fetchAPI/data/2026-04-15_09-28-20/fact_returns.csv
+2026-04-15 09:28:20,702 [INFO] HTTP Request: GET https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_sales.csv "HTTP/1.1 200 OK"
+2026-04-15 09:28:20,707 [INFO] SUCCESS — saved fact_sales.csv (335457 bytes) → /workspaces/claude-ai-test/.claude/skills/fetchAPI/data/2026-04-15_09-28-20/fact_sales.csv
+2026-04-15 09:28:20,733 [INFO] HTTP Request: GET https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_product.csv "HTTP/1.1 200 OK"
+2026-04-15 09:28:20,734 [INFO] SUCCESS — saved dim_product.csv (648 bytes) → /workspaces/claude-ai-test/.claude/skills/fetchAPI/data/2026-04-15_09-28-20/dim_product.csv
+2026-04-15 09:28:20,744 [INFO] HTTP Request: GET https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_date.csv "HTTP/1.1 200 OK"
+2026-04-15 09:28:20,745 [INFO] SUCCESS — saved dim_date.csv (6708 bytes) → /workspaces/claude-ai-test/.claude/skills/fetchAPI/data/2026-04-15_09-28-20/dim_date.csv
+2026-04-15 09:28:20,833 [INFO] HTTP Request: GET https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_store.csv "HTTP/1.1 200 OK"
+2026-04-15 09:28:20,835 [INFO] SUCCESS — saved dim_store.csv (441 bytes) → /workspaces/claude-ai-test/.claude/skills/fetchAPI/data/2026-04-15_09-28-20/dim_store.csv
+2026-04-15 09:28:20,835 [INFO] ============================================================
+2026-04-15 09:28:20,835 [INFO] SUMMARY — 6 succeeded, 0 failed
+2026-04-15 09:28:20,835 [INFO]   [OK ] dim_customer.csv
+2026-04-15 09:28:20,836 [INFO]   [OK ] dim_date.csv
+2026-04-15 09:28:20,836 [INFO]   [OK ] dim_store.csv
+2026-04-15 09:28:20,836 [INFO]   [OK ] dim_product.csv
+2026-04-15 09:28:20,836 [INFO]   [OK ] fact_sales.csv
+2026-04-15 09:28:20,836 [INFO]   [OK ] fact_returns.csv
+2026-04-15 09:28:20,836 [INFO] ============================================================

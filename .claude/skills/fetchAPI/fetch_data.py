@@ -45,8 +45,14 @@ async def fetch_url(client: httpx.AsyncClient, url: str) -> tuple[str, bool, str
         dest.write_text(response.text, encoding="utf-8")
         logger.info(f"SUCCESS — saved {filename} ({len(response.text)} bytes) → {dest}")
         return filename, True, None
-    except Exception as exc:
-        logger.error(f"FAILED  — {filename}: {exc}")
+    except httpx.TimeoutException as exc:
+        logger.error(f"TIMEOUT — {filename}: {exc}")
+        return filename, False, str(exc)
+    except httpx.HTTPStatusError as exc:
+        logger.error(f"HTTP {exc.response.status_code} — {filename}: {exc}")
+        return filename, False, str(exc)
+    except httpx.RequestError as exc:
+        logger.error(f"REQUEST ERROR — {filename}: {exc}")
         return filename, False, str(exc)
 
 

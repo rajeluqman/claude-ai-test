@@ -136,6 +136,16 @@ python .claude/skills/visualize/scripts/visualize.py
 
 ---
 
+## Development Journey
+
+| Branch | PR | What was built |
+|---|---|---|
+| `feature/data-pipeline-skills` | [#1](https://github.com/rajeluqman/python-matplotlib-pipeline/pull/1) | Project structure, CLAUDE.md, fetchAPI skill (async CSV ingestion), migrate skill (CSV → Parquet), initial visualize skill (Google Sheets export) |
+| `feature/matplotlib-visualization` | [#2](https://github.com/rajeluqman/python-matplotlib-pipeline/pull/2) | Replaced Google Sheets / Looker Studio with matplotlib + seaborn — 8 PNG charts, KPI computation, timestamped output folders |
+| `fix/error-handling` | — | Specific HTTP exceptions in fetchAPI, per-file DLQ pattern in migrate, division-by-zero guards in KPI computation, per-chart try-except in visualize |
+
+---
+
 ## Conventions
 
 See [CLAUDE.md](CLAUDE.md) for full coding standards, git branching strategy, and guardrails.

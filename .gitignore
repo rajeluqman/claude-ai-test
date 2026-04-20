@@ -24,3 +24,12 @@ claudecode/pyvenv.cfg
 
 # gspread token
 .config/gspread/
+
+# Claude Code internal
+.claude/agents/
+.claude/commands/
+.claude/settings.json
+
+# Unused stubs
+claudecode/README.md
+claudecode/main.py

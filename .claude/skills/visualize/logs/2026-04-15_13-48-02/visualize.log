@@ -1,0 +1,225 @@
+2026-04-20 02:39:37,279 [INFO] ============================================================
+2026-04-20 02:39:37,279 [INFO] visualize — started
+2026-04-20 02:39:37,279 [INFO] Source  → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-20 02:39:37,280 [INFO] Output  → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02
+2026-04-20 02:39:37,280 [INFO] Log     → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/visualize.log
+2026-04-20 02:39:37,280 [INFO] ============================================================
+2026-04-20 02:39:38,573 [INFO] Loaded 6 parquet files
+2026-04-20 02:39:38,864 [INFO] KPIs computed:
+2026-04-20 02:39:38,865 [INFO]   total_sales                      904,975.10
+2026-04-20 02:39:38,865 [INFO]   total_returns                     27,259.78
+2026-04-20 02:39:38,865 [INFO]   net_sales                        877,715.32
+2026-04-20 02:39:38,868 [INFO]   avg_sales_per_store              180,995.02
+2026-04-20 02:39:38,868 [INFO]   avg_sales_per_product             90,497.51
+2026-04-20 02:39:38,868 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-20 02:39:38,943 [INFO] sales_detail   — 7,173 rows
+2026-04-20 02:39:38,943 [INFO] returns_detail — 215 rows
+2026-04-20 02:39:38,944 [INFO] Building charts...
+2026-04-20 02:39:39,387 [INFO]   Saved: sales_trend.png
+2026-04-20 02:39:39,551 [INFO]   Saved: sales_by_store.png
+2026-04-20 02:39:40,005 [INFO]   Saved: sales_by_product.png
+2026-04-20 02:39:40,230 [INFO]   Saved: sales_by_customer.png
+2026-04-20 02:39:40,420 [INFO]   Saved: returns_trend.png
+2026-04-20 02:39:40,580 [INFO]   Saved: returns_by_store.png
+2026-04-20 02:39:40,770 [INFO]   Saved: returns_by_product.png
+2026-04-20 02:39:40,900 [INFO]   Saved: returns_by_return_reason.png
+2026-04-20 02:39:40,900 [INFO] ============================================================
+2026-04-20 02:39:40,900 [INFO] SUMMARY — 8 charts saved
+2026-04-20 02:39:40,900 [INFO] Output  → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02
+2026-04-20 02:39:40,901 [INFO]   [OK] returns_by_product.png
+2026-04-20 02:39:40,901 [INFO]   [OK] returns_by_return_reason.png
+2026-04-20 02:39:40,901 [INFO]   [OK] returns_by_store.png
+2026-04-20 02:39:40,901 [INFO]   [OK] returns_trend.png
+2026-04-20 02:39:40,901 [INFO]   [OK] sales_by_customer.png
+2026-04-20 02:39:40,901 [INFO]   [OK] sales_by_product.png
+2026-04-20 02:39:40,901 [INFO]   [OK] sales_by_store.png
+2026-04-20 02:39:40,901 [INFO]   [OK] sales_trend.png
+2026-04-20 02:39:40,901 [INFO] ============================================================
+2026-04-20 02:58:57,148 [INFO] ============================================================
+2026-04-20 02:58:57,148 [INFO] visualize — started
+2026-04-20 02:58:57,148 [INFO] Source  → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-20 02:58:57,148 [INFO] Output  → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02
+2026-04-20 02:58:57,148 [INFO] Log     → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/visualize.log
+2026-04-20 02:58:57,148 [INFO] ============================================================
+2026-04-20 02:58:57,180 [INFO] Loaded 6 parquet files
+2026-04-20 02:58:57,181 [INFO] KPIs computed:
+2026-04-20 02:58:57,181 [INFO]   total_sales                      904,975.10
+2026-04-20 02:58:57,181 [INFO]   total_returns                     27,259.78
+2026-04-20 02:58:57,181 [INFO]   net_sales                        877,715.32
+2026-04-20 02:58:57,182 [INFO]   avg_sales_per_store              180,995.02
+2026-04-20 02:58:57,182 [INFO]   avg_sales_per_product             90,497.51
+2026-04-20 02:58:57,182 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-20 02:58:57,206 [INFO] sales_detail   — 7,173 rows
+2026-04-20 02:58:57,206 [INFO] returns_detail — 215 rows
+2026-04-20 02:58:57,206 [INFO] Building charts...
+2026-04-20 02:58:57,525 [INFO]   Saved: sales_trend.png
+2026-04-20 02:58:57,705 [INFO]   Saved: sales_by_store.png
+2026-04-20 02:58:57,932 [INFO]   Saved: sales_by_product.png
+2026-04-20 02:58:58,115 [INFO]   Saved: sales_by_customer.png
+2026-04-20 02:58:58,316 [INFO]   Saved: returns_trend.png
+2026-04-20 02:58:58,466 [INFO]   Saved: returns_by_store.png
+2026-04-20 02:58:58,690 [INFO]   Saved: returns_by_product.png
+2026-04-20 02:58:58,822 [INFO]   Saved: returns_by_return_reason.png
+2026-04-20 02:58:58,822 [INFO] ============================================================
+2026-04-20 02:58:58,822 [INFO] SUMMARY — 8 charts saved
+2026-04-20 02:58:58,822 [INFO] Output  → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02
+2026-04-20 02:58:58,823 [INFO]   [OK] returns_by_product.png
+2026-04-20 02:58:58,823 [INFO]   [OK] returns_by_return_reason.png
+2026-04-20 02:58:58,823 [INFO]   [OK] returns_by_store.png
+2026-04-20 02:58:58,823 [INFO]   [OK] returns_trend.png
+2026-04-20 02:58:58,823 [INFO]   [OK] sales_by_customer.png
+2026-04-20 02:58:58,823 [INFO]   [OK] sales_by_product.png
+2026-04-20 02:58:58,823 [INFO]   [OK] sales_by_store.png
+2026-04-20 02:58:58,823 [INFO]   [OK] sales_trend.png
+2026-04-20 02:58:58,823 [INFO] ============================================================
+2026-04-20 03:02:26,843 [INFO] ============================================================
+2026-04-20 03:02:26,843 [INFO] visualize — started
+2026-04-20 03:02:26,843 [INFO] Source  → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-20 03:02:26,843 [INFO] Output  → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02
+2026-04-20 03:02:26,843 [INFO] Log     → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/visualize.log
+2026-04-20 03:02:26,844 [INFO] ============================================================
+2026-04-20 03:02:26,872 [INFO] Loaded 6 parquet files
+2026-04-20 03:02:26,874 [INFO] KPIs computed:
+2026-04-20 03:02:26,874 [INFO]   total_sales                      904,975.10
+2026-04-20 03:02:26,874 [INFO]   total_returns                     27,259.78
+2026-04-20 03:02:26,874 [INFO]   net_sales                        877,715.32
+2026-04-20 03:02:26,874 [INFO]   avg_sales_per_store              180,995.02
+2026-04-20 03:02:26,874 [INFO]   avg_sales_per_product             90,497.51
+2026-04-20 03:02:26,875 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-20 03:02:26,898 [INFO] sales_detail   — 7,173 rows
+2026-04-20 03:02:26,898 [INFO] returns_detail — 215 rows
+2026-04-20 03:02:26,898 [INFO] Building charts...
+2026-04-20 03:02:27,170 [INFO]   Saved: sales_trend.png
+2026-04-20 03:02:27,327 [INFO]   Saved: sales_by_store.png
+2026-04-20 03:02:27,547 [INFO]   Saved: sales_by_product.png
+2026-04-20 03:02:27,728 [INFO]   Saved: sales_by_customer.png
+2026-04-20 03:02:27,923 [INFO]   Saved: returns_trend.png
+2026-04-20 03:02:28,078 [INFO]   Saved: returns_by_store.png
+2026-04-20 03:02:28,266 [INFO]   Saved: returns_by_product.png
+2026-04-20 03:02:28,408 [INFO]   Saved: returns_by_return_reason.png
+2026-04-20 03:02:28,408 [INFO] ============================================================
+2026-04-20 03:02:28,408 [INFO] SUMMARY — 8 charts saved
+2026-04-20 03:02:28,408 [INFO] Output  → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02
+2026-04-20 03:02:28,408 [INFO]   [OK] returns_by_product.png
+2026-04-20 03:02:28,408 [INFO]   [OK] returns_by_return_reason.png
+2026-04-20 03:02:28,408 [INFO]   [OK] returns_by_store.png
+2026-04-20 03:02:28,409 [INFO]   [OK] returns_trend.png
+2026-04-20 03:02:28,409 [INFO]   [OK] sales_by_customer.png
+2026-04-20 03:02:28,409 [INFO]   [OK] sales_by_product.png
+2026-04-20 03:02:28,409 [INFO]   [OK] sales_by_store.png
+2026-04-20 03:02:28,409 [INFO]   [OK] sales_trend.png
+2026-04-20 03:02:28,409 [INFO] ============================================================
+2026-04-20 03:06:06,661 [INFO] ============================================================
+2026-04-20 03:06:06,661 [INFO] visualize — started
+2026-04-20 03:06:06,661 [INFO] Source    → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-20 03:06:06,661 [INFO] Run       → 2026-04-20_03-06-06
+2026-04-20 03:06:06,661 [INFO] Output    → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-06
+2026-04-20 03:06:06,661 [INFO] Log       → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/visualize.log
+2026-04-20 03:06:06,661 [INFO] ============================================================
+2026-04-20 03:06:06,687 [INFO] Loaded 6 parquet files
+2026-04-20 03:06:06,689 [INFO] KPIs computed:
+2026-04-20 03:06:06,689 [INFO]   total_sales                      904,975.10
+2026-04-20 03:06:06,689 [INFO]   total_returns                     27,259.78
+2026-04-20 03:06:06,689 [INFO]   net_sales                        877,715.32
+2026-04-20 03:06:06,689 [INFO]   avg_sales_per_store              180,995.02
+2026-04-20 03:06:06,689 [INFO]   avg_sales_per_product             90,497.51
+2026-04-20 03:06:06,689 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-20 03:06:06,713 [INFO] sales_detail   — 7,173 rows
+2026-04-20 03:06:06,713 [INFO] returns_detail — 215 rows
+2026-04-20 03:06:06,713 [INFO] Building charts...
+2026-04-20 03:06:06,938 [INFO]   Saved: sales_trend.png
+2026-04-20 03:06:07,126 [INFO]   Saved: sales_by_store.png
+2026-04-20 03:06:07,449 [INFO]   Saved: sales_by_product.png
+2026-04-20 03:06:07,718 [INFO]   Saved: sales_by_customer.png
+2026-04-20 03:06:07,911 [INFO]   Saved: returns_trend.png
+2026-04-20 03:06:08,071 [INFO]   Saved: returns_by_store.png
+2026-04-20 03:06:08,252 [INFO]   Saved: returns_by_product.png
+2026-04-20 03:06:08,386 [INFO]   Saved: returns_by_return_reason.png
+2026-04-20 03:06:08,387 [INFO] ============================================================
+2026-04-20 03:06:08,387 [INFO] SUMMARY — 8 charts saved
+2026-04-20 03:06:08,387 [INFO] Output  → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-06
+2026-04-20 03:06:08,387 [INFO]   [OK] returns_by_product.png
+2026-04-20 03:06:08,387 [INFO]   [OK] returns_by_return_reason.png
+2026-04-20 03:06:08,387 [INFO]   [OK] returns_by_store.png
+2026-04-20 03:06:08,387 [INFO]   [OK] returns_trend.png
+2026-04-20 03:06:08,388 [INFO]   [OK] sales_by_customer.png
+2026-04-20 03:06:08,388 [INFO]   [OK] sales_by_product.png
+2026-04-20 03:06:08,388 [INFO]   [OK] sales_by_store.png
+2026-04-20 03:06:08,388 [INFO]   [OK] sales_trend.png
+2026-04-20 03:06:08,388 [INFO] ============================================================
+2026-04-20 03:06:11,320 [INFO] ============================================================
+2026-04-20 03:06:11,321 [INFO] visualize — started
+2026-04-20 03:06:11,321 [INFO] Source    → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-20 03:06:11,321 [INFO] Run       → 2026-04-20_03-06-11
+2026-04-20 03:06:11,321 [INFO] Output    → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-11
+2026-04-20 03:06:11,321 [INFO] Log       → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/visualize.log
+2026-04-20 03:06:11,321 [INFO] ============================================================
+2026-04-20 03:06:11,358 [INFO] Loaded 6 parquet files
+2026-04-20 03:06:11,360 [INFO] KPIs computed:
+2026-04-20 03:06:11,361 [INFO]   total_sales                      904,975.10
+2026-04-20 03:06:11,361 [INFO]   total_returns                     27,259.78
+2026-04-20 03:06:11,361 [INFO]   net_sales                        877,715.32
+2026-04-20 03:06:11,361 [INFO]   avg_sales_per_store              180,995.02
+2026-04-20 03:06:11,361 [INFO]   avg_sales_per_product             90,497.51
+2026-04-20 03:06:11,361 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-20 03:06:11,398 [INFO] sales_detail   — 7,173 rows
+2026-04-20 03:06:11,399 [INFO] returns_detail — 215 rows
+2026-04-20 03:06:11,401 [INFO] Building charts...
+2026-04-20 03:06:11,659 [INFO]   Saved: sales_trend.png
+2026-04-20 03:06:11,806 [INFO]   Saved: sales_by_store.png
+2026-04-20 03:06:12,024 [INFO]   Saved: sales_by_product.png
+2026-04-20 03:06:12,244 [INFO]   Saved: sales_by_customer.png
+2026-04-20 03:06:12,441 [INFO]   Saved: returns_trend.png
+2026-04-20 03:06:12,596 [INFO]   Saved: returns_by_store.png
+2026-04-20 03:06:12,788 [INFO]   Saved: returns_by_product.png
+2026-04-20 03:06:12,923 [INFO]   Saved: returns_by_return_reason.png
+2026-04-20 03:06:12,924 [INFO] ============================================================
+2026-04-20 03:06:12,924 [INFO] SUMMARY — 8 charts saved
+2026-04-20 03:06:12,924 [INFO] Output  → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-11
+2026-04-20 03:06:12,924 [INFO]   [OK] returns_by_product.png
+2026-04-20 03:06:12,924 [INFO]   [OK] returns_by_return_reason.png
+2026-04-20 03:06:12,924 [INFO]   [OK] returns_by_store.png
+2026-04-20 03:06:12,924 [INFO]   [OK] returns_trend.png
+2026-04-20 03:06:12,924 [INFO]   [OK] sales_by_customer.png
+2026-04-20 03:06:12,927 [INFO]   [OK] sales_by_product.png
+2026-04-20 03:06:12,927 [INFO]   [OK] sales_by_store.png
+2026-04-20 03:06:12,927 [INFO]   [OK] sales_trend.png
+2026-04-20 03:06:12,929 [INFO] ============================================================
+2026-04-20 03:06:53,088 [INFO] ============================================================
+2026-04-20 03:06:53,088 [INFO] visualize — started
+2026-04-20 03:06:53,089 [INFO] Source    → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-15_13-48-02
+2026-04-20 03:06:53,089 [INFO] Run       → 2026-04-20_03-06-53
+2026-04-20 03:06:53,089 [INFO] Output    → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-53
+2026-04-20 03:06:53,090 [INFO] Log       → /workspaces/claude-ai-test/.claude/skills/visualize/logs/2026-04-15_13-48-02/visualize.log
+2026-04-20 03:06:53,091 [INFO] ============================================================
+2026-04-20 03:06:53,129 [INFO] Loaded 6 parquet files
+2026-04-20 03:06:53,130 [INFO] KPIs computed:
+2026-04-20 03:06:53,131 [INFO]   total_sales                      904,975.10
+2026-04-20 03:06:53,131 [INFO]   total_returns                     27,259.78
+2026-04-20 03:06:53,131 [INFO]   net_sales                        877,715.32
+2026-04-20 03:06:53,131 [INFO]   avg_sales_per_store              180,995.02
+2026-04-20 03:06:53,131 [INFO]   avg_sales_per_product             90,497.51
+2026-04-20 03:06:53,131 [INFO]   avg_sales_per_customer            22,624.38
+2026-04-20 03:06:53,159 [INFO] sales_detail   — 7,173 rows
+2026-04-20 03:06:53,160 [INFO] returns_detail — 215 rows
+2026-04-20 03:06:53,160 [INFO] Building charts...
+2026-04-20 03:06:53,377 [INFO]   Saved: sales_trend.png
+2026-04-20 03:06:53,533 [INFO]   Saved: sales_by_store.png
+2026-04-20 03:06:53,782 [INFO]   Saved: sales_by_product.png
+2026-04-20 03:06:53,973 [INFO]   Saved: sales_by_customer.png
+2026-04-20 03:06:54,207 [INFO]   Saved: returns_trend.png
+2026-04-20 03:06:54,364 [INFO]   Saved: returns_by_store.png
+2026-04-20 03:06:54,552 [INFO]   Saved: returns_by_product.png
+2026-04-20 03:06:54,688 [INFO]   Saved: returns_by_return_reason.png
+2026-04-20 03:06:54,688 [INFO] ============================================================
+2026-04-20 03:06:54,688 [INFO] SUMMARY — 8 charts saved
+2026-04-20 03:06:54,688 [INFO] Output  → /workspaces/claude-ai-test/.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-53
+2026-04-20 03:06:54,689 [INFO]   [OK] returns_by_product.png
+2026-04-20 03:06:54,689 [INFO]   [OK] returns_by_return_reason.png
+2026-04-20 03:06:54,689 [INFO]   [OK] returns_by_store.png
+2026-04-20 03:06:54,689 [INFO]   [OK] returns_trend.png
+2026-04-20 03:06:54,689 [INFO]   [OK] sales_by_customer.png
+2026-04-20 03:06:54,689 [INFO]   [OK] sales_by_product.png
+2026-04-20 03:06:54,689 [INFO]   [OK] sales_by_store.png
+2026-04-20 03:06:54,689 [INFO]   [OK] sales_trend.png
+2026-04-20 03:06:54,689 [INFO] ============================================================

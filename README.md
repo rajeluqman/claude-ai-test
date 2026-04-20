@@ -1,6 +1,6 @@
-# Python ETL Data Pipeline
+# Python Matplotlib Pipeline
 
-A modular data pipeline project built with Python, implementing a Medallion architecture (Bronze / Silver / Gold) with dbt-style transformation layers. The pipeline ingests raw data from external APIs, converts it to Parquet format, computes business KPIs, and exports to Google Sheets for Looker Studio visualization.
+A modular data pipeline project built with Python, implementing a Medallion architecture (Bronze / Silver / Gold). The pipeline ingests raw data from external APIs, converts it to Parquet format, computes business KPIs, and generates visualizations using matplotlib and seaborn.
 
 ---
 
@@ -16,7 +16,7 @@ Source (API)
 [ migrate ]    — CSV → Parquet conversion (Silver)
      │
      ▼
-[ visualize ]  — KPI computation → Google Sheets → Looker Studio (Gold)
+[ visualize ]  — KPI computation + matplotlib/seaborn charts (Gold)
 ```
 
 ---
@@ -37,10 +37,10 @@ Reads the latest CSV folder from fetchAPI output and converts all files to Parqu
 - **Output:** `.claude/skills/migrate/data/<YYYY-MM-DD_HH-MM-SS>/`
 
 ### visualize
-Reads the latest Parquet folder, computes 6 business KPIs, builds denormalized tables via dimension joins, and exports to Google Sheets for Looker Studio.
+Reads the latest Parquet folder, computes 6 business KPIs, builds denormalized tables via dimension joins, and saves 8 charts as PNG files.
 
-- **Script:** `.claude/skills/visualize/scripts/export_to_sheets.py`
-- **Output:** Google Spreadsheet `visualize-pipeline` (3 tabs)
+- **Script:** `.claude/skills/visualize/scripts/visualize.py`
+- **Output:** `.claude/skills/visualize/visualizations/<source-timestamp>/<run-timestamp>/`
 
 #### KPIs Computed
 
@@ -53,18 +53,29 @@ Reads the latest Parquet folder, computes 6 business KPIs, builds denormalized t
 | Avg Sales per Product | Total Sales ÷ unique products |
 | Avg Sales per Customer | Total Sales ÷ unique customers |
 
-#### Looker Studio Charts
+---
 
-| Chart | Data Source |
-|---|---|
-| Sales trend over time | `sales_detail` |
-| Sales by store | `sales_detail` |
-| Sales by product | `sales_detail` |
-| Sales by customer | `sales_detail` |
-| Returns trend over time | `returns_detail` |
-| Returns by store | `returns_detail` |
-| Returns by product | `returns_detail` |
-| Returns by return reason | `returns_detail` |
+## Visualizations
+
+### Sales
+
+![Sales Trend](.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-53/sales_trend.png)
+
+![Sales by Store](.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-53/sales_by_store.png)
+
+![Sales by Product](.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-53/sales_by_product.png)
+
+![Sales by Customer](.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-53/sales_by_customer.png)
+
+### Returns
+
+![Returns Trend](.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-53/returns_trend.png)
+
+![Returns by Store](.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-53/returns_by_store.png)
+
+![Returns by Product](.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-53/returns_by_product.png)
+
+![Returns by Return Reason](.claude/skills/visualize/visualizations/2026-04-15_13-48-02/2026-04-20_03-06-53/returns_by_return_reason.png)
 
 ---
 
@@ -75,7 +86,7 @@ Reads the latest Parquet folder, computes 6 business KPIs, builds denormalized t
 | Ingestion | Python · httpx · asyncio |
 | Storage | Parquet · pyarrow |
 | Transformation | pandas |
-| Visualization | Google Sheets · Looker Studio |
+| Visualization | matplotlib · seaborn |
 | Pipeline Design | Medallion Architecture |
 | Future | PySpark · Airflow · dbt · Snowflake |
 
@@ -85,14 +96,11 @@ Reads the latest Parquet folder, computes 6 business KPIs, builds denormalized t
 
 ### Requirements
 - Python 3.12+
-- Google Cloud project with Sheets API + Drive API enabled
-- OAuth 2.0 credentials (`client_secret.json`)
 
 ### Install dependencies
 
 ```bash
-# Using the claudecode virtual environment
-pip install pandas pyarrow gspread httpx
+pip install pandas pyarrow httpx matplotlib seaborn
 ```
 
 ### Run the pipeline
@@ -104,17 +112,9 @@ python .claude/skills/fetchAPI/fetch_data.py
 # Step 2 — Convert CSV to Parquet
 python .claude/skills/migrate/scripts/convert_to_parquet.py
 
-# Step 3 — Compute KPIs and export to Google Sheets
-python .claude/skills/visualize/scripts/export_to_sheets.py
+# Step 3 — Compute KPIs and generate charts
+python .claude/skills/visualize/scripts/visualize.py
 ```
-
-### Google Sheets setup (one-time)
-
-1. Go to [console.cloud.google.com](https://console.cloud.google.com) → create a free project
-2. Enable **Google Sheets API** and **Google Drive API**
-3. Create **OAuth 2.0 Client ID** (Desktop app) → download JSON → rename to `client_secret.json`
-4. Place at `.claude/skills/visualize/credentials/client_secret.json`
-5. First run opens a browser for authorization → token is cached automatically
 
 ---
 
@@ -127,7 +127,8 @@ python .claude/skills/visualize/scripts/export_to_sheets.py
 │   └── skills/
 │       ├── fetchAPI/           # Ingestion skill
 │       ├── migrate/            # Conversion skill
-│       └── visualize/          # KPI + export skill
+│       └── visualize/          # KPI + visualization skill
+│           └── visualizations/ # Generated PNG charts
 ├── claudecode/                 # Python virtual environment
 ├── CLAUDE.md                   # Project conventions for Claude Code
 └── README.md

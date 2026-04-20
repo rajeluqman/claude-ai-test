@@ -36,7 +36,7 @@ def get_latest_folder(base: Path) -> Path:
     return folders[-1]
 
 
-def convert_csv_to_parquet(source_folder: Path, dest_folder: Path) -> list[dict]:
+def convert_csv_to_parquet(source_folder: Path, dest_folder: Path) -> tuple[list[dict], list[str]]:
     dest_folder.mkdir(parents=True, exist_ok=True)
     csv_files = sorted(source_folder.glob("*.csv"))
 
@@ -46,14 +46,19 @@ def convert_csv_to_parquet(source_folder: Path, dest_folder: Path) -> list[dict]
     logger.info(f"Found {len(csv_files)} CSV file(s) to convert")
 
     results = []
+    failed = []
     for csv_path in csv_files:
-        df = pd.read_csv(csv_path)
-        parquet_path = dest_folder / csv_path.with_suffix(".parquet").name
-        df.to_parquet(parquet_path, index=False, engine="pyarrow")
-        results.append({"file": csv_path.name, "rows": len(df), "dest": parquet_path})
-        logger.info(f"  Converted: {csv_path.name} → {parquet_path.name} ({len(df):,} rows)")
+        try:
+            df = pd.read_csv(csv_path)
+            parquet_path = dest_folder / csv_path.with_suffix(".parquet").name
+            df.to_parquet(parquet_path, index=False, engine="pyarrow")
+            results.append({"file": csv_path.name, "rows": len(df), "dest": parquet_path})
+            logger.info(f"  Converted: {csv_path.name} → {parquet_path.name} ({len(df):,} rows)")
+        except Exception as exc:
+            failed.append(csv_path.name)
+            logger.warning(f"  FAILED: {csv_path.name} — {exc}")
 
-    return results
+    return results, failed
 
 
 def main() -> None:
@@ -71,14 +76,16 @@ def main() -> None:
     logger.info(f"Log           → {LOG_BASE / latest_folder.name / 'convert_to_parquet.log'}")
     logger.info("=" * 60)
 
-    results = convert_csv_to_parquet(latest_folder, dest_folder)
+    results, failed = convert_csv_to_parquet(latest_folder, dest_folder)
 
     total_rows = sum(r["rows"] for r in results)
     logger.info("=" * 60)
-    logger.info(f"SUMMARY — {len(results)} files converted | {total_rows:,} total rows")
+    logger.info(f"SUMMARY — {len(results)} converted | {len(failed)} failed | {total_rows:,} total rows")
     logger.info(f"Output  → {dest_folder}")
     for r in results:
-        logger.info(f"  [OK] {r['file']:<25} {r['rows']:>6,} rows")
+        logger.info(f"  [OK]  {r['file']:<25} {r['rows']:>6,} rows")
+    for name in failed:
+        logger.warning(f"  [ERR] {name}")
     logger.info("=" * 60)
 
 

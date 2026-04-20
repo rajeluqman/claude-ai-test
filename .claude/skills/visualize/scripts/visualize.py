@@ -52,9 +52,9 @@ def compute_kpis(sales_df: pd.DataFrame, returns_df: pd.DataFrame) -> dict[str, 
         "total_sales":            round(total_sales, 2),
         "total_returns":          round(total_returns, 2),
         "net_sales":              round(total_sales - total_returns, 2),
-        "avg_sales_per_store":    round(total_sales / sales_df["store_sk"].nunique(), 2),
-        "avg_sales_per_product":  round(total_sales / sales_df["product_sk"].nunique(), 2),
-        "avg_sales_per_customer": round(total_sales / sales_df["customer_sk"].nunique(), 2),
+        "avg_sales_per_store":    round(total_sales / max(1, sales_df["store_sk"].nunique()), 2),
+        "avg_sales_per_product":  round(total_sales / max(1, sales_df["product_sk"].nunique()), 2),
+        "avg_sales_per_customer": round(total_sales / max(1, sales_df["customer_sk"].nunique()), 2),
     }
 
 
@@ -82,80 +82,110 @@ def save_chart(fig: plt.Figure, path: Path, name: str) -> None:
     logger.info(f"  Saved: {name}")
 
 
-def build_charts(sales: pd.DataFrame, returns: pd.DataFrame, out_dir: Path) -> None:
+def build_charts(sales: pd.DataFrame, returns: pd.DataFrame, out_dir: Path) -> list[str]:
     out_dir.mkdir(parents=True, exist_ok=True)
+    failed = []
 
-    # --- Sales trend over time ---
+    charts = [
+        ("sales_trend",           _chart_sales_trend,           sales),
+        ("sales_by_store",        _chart_sales_by_store,        sales),
+        ("sales_by_product",      _chart_sales_by_product,      sales),
+        ("sales_by_customer",     _chart_sales_by_customer,     sales),
+        ("returns_trend",         _chart_returns_trend,         returns),
+        ("returns_by_store",      _chart_returns_by_store,      returns),
+        ("returns_by_product",    _chart_returns_by_product,    returns),
+        ("returns_by_return_reason", _chart_returns_by_reason,  returns),
+    ]
+
+    for name, fn, df in charts:
+        try:
+            fig = fn(df)
+            save_chart(fig, out_dir / f"{name}.png", f"{name}.png")
+        except Exception as exc:
+            logger.warning(f"  FAILED chart: {name} — {exc}")
+            failed.append(name)
+
+    return failed
+
+
+def _chart_sales_trend(sales: pd.DataFrame) -> plt.Figure:
     trend = sales.groupby("date")["net_amount"].sum().reset_index()
     fig, ax = plt.subplots(figsize=(12, 4))
     sns.lineplot(data=trend, x="date", y="net_amount", ax=ax)
     ax.set_title("Sales Trend Over Time")
     ax.set_xlabel("Date")
     ax.set_ylabel("Net Amount")
-    save_chart(fig, out_dir / "sales_trend.png", "sales_trend.png")
+    return fig
 
-    # --- Sales by store ---
+
+def _chart_sales_by_store(sales: pd.DataFrame) -> plt.Figure:
     by_store = sales.groupby("store_name")["net_amount"].sum().sort_values()
     fig, ax = plt.subplots(figsize=(8, 5))
     sns.barplot(x=by_store.values, y=by_store.index, ax=ax)
     ax.set_title("Sales by Store")
     ax.set_xlabel("Net Amount")
     ax.set_ylabel("Store")
-    save_chart(fig, out_dir / "sales_by_store.png", "sales_by_store.png")
+    return fig
 
-    # --- Sales by product ---
+
+def _chart_sales_by_product(sales: pd.DataFrame) -> plt.Figure:
     by_product = sales.groupby("product_name")["net_amount"].sum().sort_values()
     fig, ax = plt.subplots(figsize=(8, 5))
     sns.barplot(x=by_product.values, y=by_product.index, ax=ax)
     ax.set_title("Sales by Product")
     ax.set_xlabel("Net Amount")
     ax.set_ylabel("Product")
-    save_chart(fig, out_dir / "sales_by_product.png", "sales_by_product.png")
+    return fig
 
-    # --- Sales by customer (top 10) ---
+
+def _chart_sales_by_customer(sales: pd.DataFrame) -> plt.Figure:
     by_customer = sales.groupby("customer_name")["net_amount"].sum().nlargest(10).sort_values()
     fig, ax = plt.subplots(figsize=(8, 6))
     sns.barplot(x=by_customer.values, y=by_customer.index, ax=ax)
     ax.set_title("Sales by Customer (Top 10)")
     ax.set_xlabel("Net Amount")
     ax.set_ylabel("Customer")
-    save_chart(fig, out_dir / "sales_by_customer.png", "sales_by_customer.png")
+    return fig
 
-    # --- Returns trend over time ---
+
+def _chart_returns_trend(returns: pd.DataFrame) -> plt.Figure:
     ret_trend = returns.groupby("date")["refund_amount"].sum().reset_index()
     fig, ax = plt.subplots(figsize=(12, 4))
     sns.lineplot(data=ret_trend, x="date", y="refund_amount", ax=ax, color="tomato")
     ax.set_title("Returns Trend Over Time")
     ax.set_xlabel("Date")
     ax.set_ylabel("Refund Amount")
-    save_chart(fig, out_dir / "returns_trend.png", "returns_trend.png")
+    return fig
 
-    # --- Returns by store ---
+
+def _chart_returns_by_store(returns: pd.DataFrame) -> plt.Figure:
     ret_store = returns.groupby("store_name")["refund_amount"].sum().sort_values()
     fig, ax = plt.subplots(figsize=(8, 5))
     sns.barplot(x=ret_store.values, y=ret_store.index, ax=ax, color="tomato")
     ax.set_title("Returns by Store")
     ax.set_xlabel("Refund Amount")
     ax.set_ylabel("Store")
-    save_chart(fig, out_dir / "returns_by_store.png", "returns_by_store.png")
+    return fig
 
-    # --- Returns by product ---
+
+def _chart_returns_by_product(returns: pd.DataFrame) -> plt.Figure:
     ret_product = returns.groupby("product_name")["refund_amount"].sum().sort_values()
     fig, ax = plt.subplots(figsize=(8, 5))
     sns.barplot(x=ret_product.values, y=ret_product.index, ax=ax, color="tomato")
     ax.set_title("Returns by Product")
     ax.set_xlabel("Refund Amount")
     ax.set_ylabel("Product")
-    save_chart(fig, out_dir / "returns_by_product.png", "returns_by_product.png")
+    return fig
 
-    # --- Returns by return reason ---
+
+def _chart_returns_by_reason(returns: pd.DataFrame) -> plt.Figure:
     ret_reason = returns.groupby("return_reason")["refund_amount"].sum().sort_values()
     fig, ax = plt.subplots(figsize=(8, 5))
     sns.barplot(x=ret_reason.values, y=ret_reason.index, ax=ax, color="steelblue")
     ax.set_title("Returns by Return Reason")
     ax.set_xlabel("Refund Amount")
     ax.set_ylabel("Return Reason")
-    save_chart(fig, out_dir / "returns_by_return_reason.png", "returns_by_return_reason.png")
+    return fig
 
 
 def main() -> None:
@@ -191,13 +221,16 @@ def main() -> None:
     logger.info(f"returns_detail — {len(returns_detail):,} rows")
 
     logger.info("Building charts...")
-    build_charts(sales_detail, returns_detail, out_dir)
+    failed_charts = build_charts(sales_detail, returns_detail, out_dir)
 
+    saved = sorted(out_dir.glob("*.png"))
     logger.info("=" * 60)
-    logger.info("SUMMARY — 8 charts saved")
+    logger.info(f"SUMMARY — {len(saved)} saved | {len(failed_charts)} failed")
     logger.info(f"Output  → {out_dir}")
-    for f in sorted(out_dir.glob("*.png")):
-        logger.info(f"  [OK] {f.name}")
+    for f in saved:
+        logger.info(f"  [OK]  {f.name}")
+    for name in failed_charts:
+        logger.warning(f"  [ERR] {name}")
     logger.info("=" * 60)
 
 

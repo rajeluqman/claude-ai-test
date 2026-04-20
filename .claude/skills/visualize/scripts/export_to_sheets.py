@@ -46,9 +46,9 @@ def compute_kpis(sales_df: pd.DataFrame, returns_df: pd.DataFrame) -> dict[str, 
         "total_sales":             round(total_sales, 2),
         "total_returns":           round(total_returns, 2),
         "net_sales":               round(total_sales - total_returns, 2),
-        "avg_sales_per_store":     round(total_sales / sales_df["store_sk"].nunique(), 2),
-        "avg_sales_per_product":   round(total_sales / sales_df["product_sk"].nunique(), 2),
-        "avg_sales_per_customer":  round(total_sales / sales_df["customer_sk"].nunique(), 2),
+        "avg_sales_per_store":     round(total_sales / max(1, sales_df["store_sk"].nunique()), 2),
+        "avg_sales_per_product":   round(total_sales / max(1, sales_df["product_sk"].nunique()), 2),
+        "avg_sales_per_customer":  round(total_sales / max(1, sales_df["customer_sk"].nunique()), 2),
     }
 
 

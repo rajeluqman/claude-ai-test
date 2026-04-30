@@ -1,0 +1,24 @@
+2026-04-21 02:35:17,800 [INFO] ============================================================
+2026-04-21 02:35:17,800 [INFO] convert_to_parquet — started
+2026-04-21 02:35:17,801 [INFO] Latest folder : 2026-04-21_02-34-55
+2026-04-21 02:35:17,801 [INFO] Source        → /workspaces/claude-ai-test/.claude/skills/fetchAPI/data/2026-04-21_02-34-55
+2026-04-21 02:35:17,801 [INFO] Output        → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-21_02-34-55
+2026-04-21 02:35:17,801 [INFO] Log           → /workspaces/claude-ai-test/.claude/skills/migrate/logs/2026-04-21_02-34-55/convert_to_parquet.log
+2026-04-21 02:35:17,801 [INFO] ============================================================
+2026-04-21 02:35:17,801 [INFO] Found 6 CSV file(s) to convert
+2026-04-21 02:35:18,100 [INFO]   Converted: dim_customer.csv → dim_customer.parquet (40 rows)
+2026-04-21 02:35:18,106 [INFO]   Converted: dim_date.csv → dim_date.parquet (90 rows)
+2026-04-21 02:35:18,109 [INFO]   Converted: dim_product.csv → dim_product.parquet (10 rows)
+2026-04-21 02:35:18,112 [INFO]   Converted: dim_store.csv → dim_store.parquet (5 rows)
+2026-04-21 02:35:18,114 [INFO]   Converted: fact_returns.csv → fact_returns.parquet (215 rows)
+2026-04-21 02:35:18,135 [INFO]   Converted: fact_sales.csv → fact_sales.parquet (7,173 rows)
+2026-04-21 02:35:18,135 [INFO] ============================================================
+2026-04-21 02:35:18,136 [INFO] SUMMARY — 6 converted | 0 failed | 7,533 total rows
+2026-04-21 02:35:18,136 [INFO] Output  → /workspaces/claude-ai-test/.claude/skills/migrate/data/2026-04-21_02-34-55
+2026-04-21 02:35:18,136 [INFO]   [OK]  dim_customer.csv              40 rows
+2026-04-21 02:35:18,136 [INFO]   [OK]  dim_date.csv                  90 rows
+2026-04-21 02:35:18,136 [INFO]   [OK]  dim_product.csv               10 rows
+2026-04-21 02:35:18,136 [INFO]   [OK]  dim_store.csv                  5 rows
+2026-04-21 02:35:18,136 [INFO]   [OK]  fact_returns.csv             215 rows
+2026-04-21 02:35:18,136 [INFO]   [OK]  fact_sales.csv             7,173 rows
+2026-04-21 02:35:18,136 [INFO] ============================================================

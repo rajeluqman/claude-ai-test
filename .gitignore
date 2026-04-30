@@ -1,0 +1,7 @@
+.env
+claudecode/
+**/credentials/
+**/client_secret*.json
+**/token*.json
+__pycache__/
+*.pyc

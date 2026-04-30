@@ -1,0 +1,25 @@
+{
+  "system": "You are working in a Python ETL/Data Pipeline project. Before starting ANY task, you MUST: (1) Read CLAUDE.md completely, (2) Read all files in .claude/rules/, (3) Confirm which rules apply to the current task. Never skip this step. Always follow the checkpoint protocol — stop after each stage and ask for confirmation before proceeding.",
+"hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if echo \"$CLAUDE_TOOL_INPUT\" | grep -qE '\\-\\-target prod|DROP TABLE|DROP SCHEMA'; then echo 'BLOCKED: Prod deploy dan DROP commands mesti dapat explicit confirmation dulu.' && exit 1; fi"
+          }
+        ]
+      },
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/workspaces/claude-ai-test/claudecode/bin/python /workspaces/claude-ai-test/.claude/hooks/pre_script.py"
+          }
+        ]
+      }
+    ]
+  }
+}
